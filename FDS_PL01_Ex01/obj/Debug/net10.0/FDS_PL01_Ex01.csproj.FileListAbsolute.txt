@@ -1,0 +1,15 @@
+D:\DOCUMENTO\ISTEC\2026 - 2027\1 - Semestre\FDS\PL01 - GustavoBarbosa\FDS_PL01_Ex01\bin\Debug\net10.0\FDS_PL01_Ex01.exe
+D:\DOCUMENTO\ISTEC\2026 - 2027\1 - Semestre\FDS\PL01 - GustavoBarbosa\FDS_PL01_Ex01\bin\Debug\net10.0\FDS_PL01_Ex01.deps.json
+D:\DOCUMENTO\ISTEC\2026 - 2027\1 - Semestre\FDS\PL01 - GustavoBarbosa\FDS_PL01_Ex01\bin\Debug\net10.0\FDS_PL01_Ex01.runtimeconfig.json
+D:\DOCUMENTO\ISTEC\2026 - 2027\1 - Semestre\FDS\PL01 - GustavoBarbosa\FDS_PL01_Ex01\bin\Debug\net10.0\FDS_PL01_Ex01.dll
+D:\DOCUMENTO\ISTEC\2026 - 2027\1 - Semestre\FDS\PL01 - GustavoBarbosa\FDS_PL01_Ex01\bin\Debug\net10.0\FDS_PL01_Ex01.pdb
+D:\DOCUMENTO\ISTEC\2026 - 2027\1 - Semestre\FDS\PL01 - GustavoBarbosa\FDS_PL01_Ex01\obj\Debug\net10.0\FDS_PL01_Ex01.GeneratedMSBuildEditorConfig.editorconfig
+D:\DOCUMENTO\ISTEC\2026 - 2027\1 - Semestre\FDS\PL01 - GustavoBarbosa\FDS_PL01_Ex01\obj\Debug\net10.0\FDS_PL01_Ex01.AssemblyInfoInputs.cache
+D:\DOCUMENTO\ISTEC\2026 - 2027\1 - Semestre\FDS\PL01 - GustavoBarbosa\FDS_PL01_Ex01\obj\Debug\net10.0\FDS_PL01_Ex01.AssemblyInfo.cs
+D:\DOCUMENTO\ISTEC\2026 - 2027\1 - Semestre\FDS\PL01 - GustavoBarbosa\FDS_PL01_Ex01\obj\Debug\net10.0\FDS_PL01_Ex01.csproj.CoreCompileInputs.cache
+D:\DOCUMENTO\ISTEC\2026 - 2027\1 - Semestre\FDS\PL01 - GustavoBarbosa\FDS_PL01_Ex01\obj\Debug\net10.0\FDS_PL01_Ex01.sourcelink.json
+D:\DOCUMENTO\ISTEC\2026 - 2027\1 - Semestre\FDS\PL01 - GustavoBarbosa\FDS_PL01_Ex01\obj\Debug\net10.0\FDS_PL01_Ex01.dll
+D:\DOCUMENTO\ISTEC\2026 - 2027\1 - Semestre\FDS\PL01 - GustavoBarbosa\FDS_PL01_Ex01\obj\Debug\net10.0\refint\FDS_PL01_Ex01.dll
+D:\DOCUMENTO\ISTEC\2026 - 2027\1 - Semestre\FDS\PL01 - GustavoBarbosa\FDS_PL01_Ex01\obj\Debug\net10.0\FDS_PL01_Ex01.pdb
+D:\DOCUMENTO\ISTEC\2026 - 2027\1 - Semestre\FDS\PL01 - GustavoBarbosa\FDS_PL01_Ex01\obj\Debug\net10.0\FDS_PL01_Ex01.genruntimeconfig.cache
+D:\DOCUMENTO\ISTEC\2026 - 2027\1 - Semestre\FDS\PL01 - GustavoBarbosa\FDS_PL01_Ex01\obj\Debug\net10.0\ref\FDS_PL01_Ex01.dll
