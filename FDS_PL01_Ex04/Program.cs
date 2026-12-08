@@ -2,7 +2,8 @@
 Console.WriteLine("1 - Computador\n2 - Portátil\n3 - Impressora\nDigite uma Opção:");
 if (!int.TryParse(Console.ReadLine(), out int opcao))
 {
-   Console.WriteLine("Opção inválida, Escreva um inteiro.");
+   Console.WriteLine("Opção inválida, Escreva um inteiro ( 1 - 3).");
+   return;
 }
 switch (opcao)
 {
